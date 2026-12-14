@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Appointments</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <script src="appointments.js" defer></script>
+</head>
+<body>
+
+    <div class="container dashboard">
+        <h1>Appointments Dashboard</h1>
+        <p>View all booked doctor appointments</p>
+
+        <div id="appointmentCount"></div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Appointment ID</th>
+                        <th>Patient Name</th>
+                        <th>Phone</th>
+                        <th>Doctor</th>
+                        <th>Date</th>
+                        <th>Time</th>
+                    </tr>
+                </thead>
+
+                <tbody id="appointmentsTable">
+                    <tr>
+                        <td colspan="6">Loading appointments...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <button onclick="window.location.href='/'">
+            Book New Appointment
+        </button>
+    </div>
+
+</body>
+</html>

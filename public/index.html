@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Appointment Booking</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Doctor Appointment Booking</h1>
+        <p>Book your appointment with our doctors</p>
+
+        <form id="appointmentForm">
+
+            <label>Patient Name</label>
+            <input type="text" id="patientName" placeholder="Enter your name" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter 10-digit phone number"
+                   maxlength="10" required>
+
+            <label>Select Doctor</label>
+            <select id="doctorName" required>
+                <option value="">Choose a doctor</option>
+                <option value="Dr. Ravi">Dr. Ravi</option>
+                <option value="Dr. Priya">Dr. Priya</option>
+                <option value="Dr. Kumar">Dr. Kumar</option>
+            </select>
+
+            <label>Appointment Date</label>
+            <input type="date" id="appointmentDate" required>
+
+            <label>Select Time Slot</label>
+            <select id="appointmentTime" required>
+                <option value="">Choose a time slot</option>
+                <option value="09:00 AM">09:00 AM</option>
+                <option value="10:00 AM">10:00 AM</option>
+                <option value="11:00 AM">11:00 AM</option>
+                <option value="12:00 PM">12:00 PM</option>
+                <option value="02:00 PM">02:00 PM</option>
+                <option value="03:00 PM">03:00 PM</option>
+                <option value="04:00 PM">04:00 PM</option>
+            </select>
+
+            <button type="submit">Book Appointment</button>
+
+        </form>
+
+        <div id="result"></div>
+    </div>
+
+</body>
+</html>
